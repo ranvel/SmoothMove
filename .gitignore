@@ -1,0 +1,25 @@
+# macOS / Xcode
+.DS_Store
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.iconset
+# SwiftPM
+.swiftpm/
+.build/
+# Carthage
+Carthage/Build/
+# CocoaPods
+Pods/
+# Archives & dSYM
+*.xcarchive
+*.dSYM
+*.dSYMs
+# Signing artifacts
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.pem
+*.key
