@@ -30,7 +30,7 @@
 @end
 #endif
 
-// ===== CGEventTap Callback =====
+// MARK: CGEventTap Callback
 static CGEventRef eventCallback(CGEventTapProxy proxy, CGEventType type, CGEventRef event, void *refcon) {
 	AppDelegate *self = (__bridge AppDelegate *)refcon;
 
@@ -344,7 +344,7 @@ static CGEventRef eventCallback(CGEventTapProxy proxy, CGEventType type, CGEvent
 
 		NSAlert *alert = [[NSAlert alloc] init];
 		alert.messageText = @"Accessibility Permission Required";
-		alert.informativeText = @"SmoothMove needs accessibility permissions for CGEventTap.\n\nPlease grant permission in System Settings > Privacy & Security > Accessibility.";
+		alert.informativeText = @"SmoothMove needs accessibility permissions to monitor mouse clicks or taps.\n\nPlease grant permission in System Settings -> Privacy & Security -> Accessibility.";
 		alert.alertStyle = NSAlertStyleWarning;
 		[alert addButtonWithTitle:@"OK"];
 		[alert runModal];
